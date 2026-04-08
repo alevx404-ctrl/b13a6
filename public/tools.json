@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "Starter Resume Kit",
+    "description": "Basic resume builder with essential templates for beginners.",
+    "price": 9.99,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "10+ templates",
+      "Basic customization",
+      "Export to PDF"
+    ],
+    "icon": "https://i.ibb.co.com/rffPcYTc/writing-2327400-1.png"
+  },
+  {
+    "id": 2,
+    "name": "Pro Resume Builder",
+    "description": "Advanced resume builder with ATS-friendly templates.",
+    "price": 19.99,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "100+ templates",
+      "ATS optimization",
+      "Export to PDF & DOCX"
+    ],
+    "icon": "https://i.ibb.co.com/yc185vTr/design-tool.png"
+  },
+  {
+    "id": 3,
+    "name": "Career Boost Monthly",
+    "description": "Monthly subscription for resume updates and career tools.",
+    "price": 7.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Unlimited edits",
+      "Job tracking",
+      "Cover letter builder"
+    ],
+    "icon": "https://i.ibb.co.com/YBtbPmG5/operation.png"
+  },
+  {
+    "id": 4,
+    "name": "Ultimate Career Pack",
+    "description": "All-in-one yearly plan for job seekers.",
+    "price": 59.99,
+    "period": "yearly",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "All templates",
+      "LinkedIn optimization",
+      "Priority support"
+    ],
+    "icon": "https://i.ibb.co.com/9mKzjTPL/portfolio.png"
+  },
+  {
+    "id": 5,
+    "name": "Portfolio Builder",
+    "description": "Create stunning online portfolios.",
+    "price": 14.99,
+    "period": "one-time",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Custom domains",
+      "Drag & drop editor",
+      "Responsive design"
+    ],
+    "icon": "https://i.ibb.co.com/LXHyBH6d/social-media.png"
+  },
+  {
+    "id": 6,
+    "name": "Interview Prep Pro",
+    "description": "Prepare for interviews with AI-powered tools.",
+    "price": 12.99,
+    "period": "monthly",
+    "tag": "best seller",
+    "tagType": "best seller",
+    "features": [
+      "Mock interviews",
+      "AI feedback",
+      "Common Q&A bank"
+    ],
+    "icon": "https://i.ibb.co.com/rffPcYTc/writing-2327400-1.png"
+  },
+  {
+    "id": 7,
+    "name": "LinkedIn Optimizer",
+    "description": "Boost your LinkedIn profile visibility.",
+    "price": 11.99,
+    "period": "one-time",
+    "tag": "popular",
+    "tagType": "popular",
+    "features": [
+      "Profile scoring",
+      "Keyword suggestions",
+      "Headline generator"
+    ],
+    "icon": "https://i.ibb.co.com/yc185vTr/design-tool.png"
+  },
+  {
+    "id": 8,
+    "name": "Job Hunter Toolkit",
+    "description": "Tools to track and manage your job applications.",
+    "price": 5.99,
+    "period": "monthly",
+    "tag": "new",
+    "tagType": "new",
+    "features": [
+      "Application tracker",
+      "Email reminders",
+      "Analytics dashboard"
+    ],
+    "icon": "https://i.ibb.co.com/YBtbPmG5/operation.png"
+  }
+]
